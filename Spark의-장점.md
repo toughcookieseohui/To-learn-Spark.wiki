@@ -1,4 +1,4 @@
-### 스파크의 장점
+### Spark의 장점
 - 기존에 Hadoop보다 10배에서 100배까지 빠름, 디스크가 아닌 메모리 사용하기 때문
 - 대부분의 빅데이터 작업을 Spark를 통해서 함
 - DAG(Directed Acyclic Graph)를 통해서 work flow를 최적화할 수 있음
