@@ -15,10 +15,10 @@
 - Ex : `grouped_rdd = rdd.groupByKey()`
 #### sortByKey()
 - 키를 기준으로 데이터를 정렬
-- Ex : sorted_rdd = rdd.sortByKey()
+- Ex : `sorted_rdd = rdd.sortByKey()`
 #### distinct()
 - 중복된 데이터를 제거하여 새로운 RDD를 반환
-- Ex : new_rdd = rdd.distinct()
+- Ex : `new_rdd = rdd.distinct()`
 #### union()
 - 두 RDD의 데이터를 중복 없이 합쳐서 새로운 RDD를 생성
-- Ex : union_rdd = rdd1.union(rdd2)
+- Ex : `union_rdd = rdd1.union(rdd2)`
