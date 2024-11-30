@@ -1,6 +1,8 @@
 ### Spark Command 종류
 - master : 클러스터 매니저 지정 `--master yarn`
-- deploy-mode : 드라이버 실행 위치 지정 `--deploy-mode cluster`
+- deploy-mode : 드라이버 실행 위치 지정 (2개 옵션)
+  - Ex : `--deploy-mode cluster`
+  - Ex : `--deploy-mode client`
 - driver-memory : 드라이버 메모리 크기 설정 `--driver-memory 8g`
 - executor-memory : executor 메모리 크기 설정 `--executor-memory 16g`
 - executor-cores : executor에서 사용할 CPU 코어 수 설정 `--executor-cores 2`
