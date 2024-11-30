@@ -13,6 +13,8 @@
 - class : 애플리케이션의 메인 클래스 지정 
   - `--class org.apache.spark.examples.SparkPi`
 
+### Pyspark Command 추가 
+
 ### --master 옵션
 - 정의 : Spark가 작업을 어디서 실행할지를 지정하는 설정. Spark 작업은 혼자(local) 또는 여러 컴퓨터로 이루어진 클러스터에서 실행될 수 있는데, 이 옵션은 어느 환경에서 작업을 수행할지 Spark에 알려주는 역할을 함
 - local : 현재 컴퓨터에서 실행 (테스트/개발용) 
