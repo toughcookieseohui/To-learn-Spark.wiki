@@ -12,6 +12,6 @@
 - **Master Node** : Spark 클러스터에서 작업을 제어하고 관리하는 노드로, 클러스터의 중심 역할을 함, Master Node에는 드라이버 프로그램이 실행됨
 - **Driver Program** : 사용자 애플리케이션이 실행되는 영역, Spark Context를 통해 클러스터와 연결하고 작업을 시작하며, DAG를 통해 작업을 계획하고 각 작업을 여러 단계로 나누어 Cluster Manager에 전달 
 - **Spark Context** : Cluster Manager에게 신호를 보냄, 이 신호를 통해 클러스터 내에서 작업을 실행할 준비를 하게 됨
-- **Cluster Manager** : Standalone, YARN, Mesos와 같은 리소스 관리자를 의미, 여러 개의 Worker Node를 관리하며 Task를 분배
+- **Cluster Manager** : Standalone, YARN, Mesos와 같은 리소스 관리자를 의미, 리소스를 관리하고 Executor에 작업을 할당할 환경을 제공
 - **Worker Node** : 실제 작업이 수행되는 노드, 여러 개의 Worker Node가 모여 클러스터를 형성함
-- **Executor** : 각 Worker Node에서 Task를 수행하는 프로세스를 의미, Cluster Manager가 분배한 Task를 작업, CPU와 1:1로 연결되어 Task가 병렬로 수행됨, 주로 Spark 애플리케이션의 계산을 담당
+- **Executor** : 각 Worker Node에서 Task를 수행하는 프로세스를 의미, CPU와 1:1로 연결되어 Task가 병렬로 수행됨, 주로 Spark 애플리케이션의 계산을 담당
