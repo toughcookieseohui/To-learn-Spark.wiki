@@ -21,10 +21,12 @@
 - Driver는 사용자가 작성한 코드를 받아 Job을 생성하고, 이를 여러 Stage와 Task로 나눕니다.
 - 생성된 Task를 Executor에게 직접 분배합니다.
 - 결과적으로 Task 분배는 Driver의 역할입니다.
+
 **Cluster Manager의 역할**
 - Cluster Manager는 클러스터 내 리소스 관리와 Executor 생성을 담당합니다.
 - Driver가 작업을 실행하려고 요청하면, Cluster Manager는 사용 가능한 리소스를 찾아서 Executor를 할당합니다.
 - 하지만, Cluster Manager는 Task를 직접 분배하지 않습니다. Task 분배는 Driver가 관리합니다.
+
 **Executor의 역할**
 - Executor는 Driver로부터 받은 Task를 실행합니다.
 - 실행 결과를 Driver로 다시 반환합니다.
